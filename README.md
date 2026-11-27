@@ -31,3 +31,7 @@ CleanGuttersIA offers a streamlined, visually attractive web presence for gutter
 1. Clone the repository:  
    `bash
    git clone https://github.com/hrptechadvisor/cleanguttersia.git
+
+
+## Website refresh
+Responsive service and pricing page, all five existing prices, $40 garage add-on, local quote estimate and phone/text/email handoff. Existing CNAME and house photos unchanged. No booking, payment, analytics or customer data collection added. Listed pricing was preserved from the previous version, not independently confirmed as current. Verify business prices, service area and photograph permissions before further commercial changes.
